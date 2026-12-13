@@ -34,7 +34,7 @@
 | objects it creates.
 */
 
-namespace Creational\FactoryMethod;
+namespace patterns\Creational\FactoryMethod\PHP;
 
 /**
  * The Creator class declares the factory method that is supposed to return an

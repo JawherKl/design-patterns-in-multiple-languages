@@ -1,17 +1,17 @@
 <table>
-  <tr>
-    <td align="center">
-      <a href="README_fr.md">🇫🇷 Zur französischen Version wechseln</a>
-    </td>
-    <td align="center">
-      <a href="README_de.md">🇩🇪 Zur deutschen Version wechseln</a>
-    </td>
-  </tr>
+    <tr>
+        <td align="center">
+            <a href="README_fr.md">🇫🇷 Zur französischen Version wechseln</a>
+        </td>
+        <td align="center">
+            <a href="README_de.md">🇩🇪 Zur deutschen Version wechseln</a>
+        </td>
+    </tr>
 </table>
 
 # Überblick über Entwurfsmuster (Design Patterns)
 
-![design-patterns](https://github.com/JawherKl/design-patterns-in-multiple-languages/blob/main/docs/design-patterns.jpeg)
+![design-patterns](../docs/design-patterns.jpeg)
 
 Dieses Repository bietet einen umfassenden Leitfaden zu **Entwurfsmustern (Design Patterns)** in der Softwareentwicklung. Entwurfsmuster sind bewährte Lösungen für häufig auftretende Probleme im Softwaredesign. Sie fördern die Wiederverwendbarkeit, Flexibilität und Wartbarkeit von Code. Im Folgenden betrachten wir die drei Hauptkategorien von Entwurfsmustern:
 
