@@ -1,17 +1,17 @@
 <table>
-  <tr>
-    <td align="center">
-      <a href="README_fr.md">🇫🇷 Switch to French</a>
-    </td>
-    <td align="center">
-      <a href="README_de.md">🇩🇪 Switch to German</a>
-    </td>
-  </tr>
+    <tr>
+        <td align="center">
+            <a href="README_fr.md">🇫🇷 Switch to French</a>
+        </td>
+        <td align="center">
+            <a href="README_de.md">🇩🇪 Switch to German</a>
+        </td>
+    </tr>
 </table>
 
 # Design Patterns Overview
 
-![design-patterns](https://github.com/JawherKl/design-patterns-in-multiple-languages/blob/main/docs/design-patterns.jpeg)
+![design-patterns](../docs/design-patterns.jpeg)
 
 This repository provides a comprehensive guide to **Design Patterns** in software engineering. Design patterns are proven solutions to common problems in software design. They promote reusability, flexibility, and maintainability of code. Below, we explore the three main categories of design patterns:
 

@@ -1,6 +1,7 @@
 <?php
 use PHPUnit\Framework\TestCase;
 use Patterns\Creational\FactoryMethod\Factory;
+//use patterns\Creational\FactoryMethod\PHP\Creator;
 
 class FactoryMethodTest extends TestCase
 {
