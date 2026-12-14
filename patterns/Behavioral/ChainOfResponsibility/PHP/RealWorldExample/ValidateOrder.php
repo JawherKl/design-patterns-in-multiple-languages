@@ -4,8 +4,8 @@
 |--------------------------------------------------------------------------
 | Chain of Responsibility Design Pattern - Validate Order
 |--------------------------------------------------------------------------
-| this example demonstrates the Factory Method Design Pattern to send various
-| types of notifications (Email, SMS).
+| this example demonstrates the Chain of Responsibility Design Pattern to
+| validate an e-commerce order through a chain of validation handlers.
 |--------------------------------------------------------------------------
 | @category  Design Pattern
 | @package   Behavioral/ChainOfResponsibility/ValidateOrder
