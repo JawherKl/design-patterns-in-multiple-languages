@@ -85,4 +85,3 @@ Mastering design patterns is essential for software engineers to write better, m
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jawherkl/design-patterns-in-multiple-languages&type=date&legend=top-left" />
  </picture>
 </a>
-
